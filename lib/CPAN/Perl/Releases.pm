@@ -364,6 +364,7 @@ our $data =
 "5.45.3" => { id => 'BOOK' },
 "5.45.4" => { id => 'EHERMAN' },
 "5.45.5" => { id => 'EHERMAN' },
+"5.45.6" => { id => 'CORION' },
 };
 
 sub perl_tarballs {
